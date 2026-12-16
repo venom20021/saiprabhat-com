@@ -12,3 +12,14 @@
 - Website: https://saiprabhat.com
 - GitHub: https://github.com/venom20021
 - LinkedIn: https://www.linkedin.com/in/saiprabhat
+
+## Projects
+- BARQ — Voice-Controlled AI Desktop Assistant: https://saiprabhat.com/projects/barq.html — Control your computer entirely by voice, powered by local and cloud AI.
+- Real-time Collaborative Whiteboard: https://saiprabhat.com/projects/collaborative-whiteboard.html — Multi-user whiteboard with real-time sync — share a link and draw together, zero setup.
+- Ludo Royale: https://saiprabhat.com/projects/ludo-royale.html — Cloud-native real-time multiplayer Ludo with a server-authoritative engine, Elo leaderboards and private rooms.
+- AI-Powered Resume Builder: https://saiprabhat.com/projects/ai-resume-builder.html — ATS-friendly resumes with Gemini-powered wording, three templates, job-description matching and PDF generation — backed by 58 passing unit tests.
+- HN Overseas Website: https://saiprabhat.com/projects/hn-overseas.html — Full redesign of a study-abroad consultancy site — country pages, success stories, a course planner and live chat.
+- Snooker & Pool Club Billing System: https://saiprabhat.com/projects/snooker-billing.html — Billing system for Masters Cue Sport Academy — live table timers, frame billing with loser-pays split, admin and supervisor roles, bookings by mobile.
+- ML Predictive Pipeline: https://saiprabhat.com/projects/ml-predictive-pipeline.html — End-to-end ML pipeline covering ingestion, feature engineering and model training, with real-time inference endpoints on AWS.
+- High-Throughput Analytics Platform: https://saiprabhat.com/projects/analytics-platform.html — Real-time analytics pipeline built on stream processing and in-memory stores, designed for continuous, low-latency insight.
+- saiprabhat.com — Interactive Portfolio: https://saiprabhat.com/projects/portfolio.html — This site: a hand-built interactive portfolio with an AI Mentor, accent themes, and SEO/GEO/AEO built in.
