@@ -1,0 +1,14 @@
+# Sai Prabhat
+
+> Sai Prabhat is a software engineer based in Lucknow, India, with 3+ years of experience building full-stack web applications and AI products with React, Node.js, TypeScript, Python (FastAPI) and AWS. He works remotely with clients and teams worldwide.
+
+## Key facts
+- Education: BSc Computer Science, University of Windsor (2020-2024)
+- Experience: Independent/freelance software engineer (2021-present); Tech Verse Solutions (2024); Coinmint (2022-2023); SpotLine (2021-2022)
+- Results: products serving 50,000+ monthly active users; 25% API latency reduction; 18% cloud cost reduction
+- Featured project: BARQ, a voice-controlled AI desktop assistant (Electron, React, Python FastAPI)
+- Services: full-stack web apps, SaaS MVPs, AI application features, APIs and cloud deployment
+- Contact: sai@saiprabhat.com
+- Website: https://saiprabhat.com
+- GitHub: https://github.com/venom20021
+- LinkedIn: https://www.linkedin.com/in/saiprabhat
